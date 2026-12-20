@@ -1,0 +1,64 @@
+2026-12-17 20:55:46  DEBUT   depart -4.325000, 15.322000 | scenario 2 | 2 obstacle(s) | altitude 15.0 m | vitesse 12.0 m/s
+2026-12-17 21:25:58  DEBUT   depart université loyola du congo, kinshasa | scenario 2 | 2 obstacle(s) | altitude 15.0 m | vitesse 10.0 m/s
+2026-12-17 21:26:42  OBSTACLE arret a > 8 m (avant) | arriere > 8 m
+2026-12-17 21:28:21  LIVREE  colis 1 | saint pierre canisius | batterie 72
+2026-12-17 21:29:13  OBSTACLE arret a > 8 m (avant) | arriere > 8 m
+2026-12-17 21:30:34  FIN     batterie 40 | duree 249 s | distance 1054 m | vitesse moyenne 8.0 m/s | energie estimee 23.1 Wh (39 % de 59.2 Wh)
+2026-12-17 21:43:02  DEBUT   depart université loyola du congo, kinshasa | scenario 2 | 2 obstacle(s) | altitude 15.0 m | vitesse 12.0 m/s
+2026-12-17 21:43:47  OBSTACLE arret a > 8 m (avant) | arriere > 8 m
+2026-12-17 21:45:25  LIVREE  colis 1 | saint pierre canisius | batterie 72
+2026-12-17 21:46:17  OBSTACLE arret a > 8 m (avant) | arriere > 8 m
+2026-12-17 21:47:37  FIN     batterie 41 | duree 247 s | distance 1054 m | vitesse moyenne 8.0 m/s | energie estimee 22.9 Wh (39 % de 59.2 Wh)
+2026-12-18 09:47:35  DEBUT   depart universite loyola du congo, kinshasa | scenario 1 | 1 obstacle(s) | altitude 5.0 m | vitesse 3.0 m/s
+2026-12-18 09:49:22  OBSTACLE arret a 2.5 m (avant) | arriere > 8 m
+2026-12-18 09:49:34  CONTOURNEMENT mesures : droite > 8 m | gauche > 8 m | cote choisi droite
+2026-12-18 10:16:23  ECHEC   colis 1 | saint pierre canisius | batterie
+2026-12-18 10:57:25  DEBUT   depart université loyola du congo, kinshasa | scenario 2 | 2 obstacle(s) | altitude 6.0 m | vitesse 12.0 m/s
+2026-12-18 10:58:13  OBSTACLE arret a > 8 m (avant) | arriere > 8 m
+2026-12-18 11:00:18  ECHEC   colis 1 | saint pierre canisius | timeout
+2026-12-18 13:21:09  DEBUT   depart univérsite loyola du congo, kinshasa | scenario 2 | 2 obstacle(s) | altitude 6.0 m | vitesse 11.0 m/s
+2026-12-18 13:21:51  OBSTACLE arret a > 8 m (avant) | arriere > 8 m
+2026-12-19 15:11:36  DEBUT   depart universite loyola du congo | scenario 2 | 2 obstacle(s) | altitude 15.0 m | vitesse 10.0 m/s
+2026-12-19 15:12:23  OBSTACLE arret a > 8 m (avant) | arriere > 8 m
+2026-12-19 15:14:11  LIVREE  colis 1 | saint pierre canisius | batterie 71
+2026-12-19 15:15:02  OBSTACLE arret a > 8 m (avant) | arriere > 8 m
+2026-12-19 15:16:23  FIN     batterie 40 | duree 249 s | distance 1054 m | vitesse moyenne 8.2 m/s | energie estimee 23.1 Wh (39 % de 59.2 Wh)
+2026-12-19 15:39:28  DEBUT   depart universite loyola du congo | scenario 3 | 2 obstacle(s) | altitude 10.0 m | vitesse 5.0 m/s
+2026-12-19 15:43:10  ATTENTE commande 2 | non confirmee
+2026-12-19 15:47:40  ATTENTE commande 2 | non confirmee
+2026-12-19 15:47:42  ATTENTE commande 3 | non confirmee
+2026-12-19 15:47:42  DEBUT   depart universite loyola du congo, kinshasa | scenario 2 | 1 obstacle(s) | altitude 15.0 m | vitesse 4.0 m/s
+2026-12-19 15:49:10  OBSTACLE arret a 2.1 m (avant) | arriere > 8 m
+2026-12-19 15:49:22  CONTOURNEMENT mesures : droite > 8 m | gauche > 8 m | cote choisi droite
+2026-12-19 15:50:32  ECHEC   colis 1 | saint pierre canisius | batterie
+2026-12-19 15:51:28  OBSTACLE arret a 2.3 m (avant) | arriere > 8 m
+2026-12-19 15:51:40  CONTOURNEMENT mesures : droite > 8 m | gauche > 8 m | cote choisi droite
+2026-12-19 15:53:42  FIN     batterie 15 | duree 352 s | distance 932 m | vitesse moyenne 3.7 m/s | energie estimee 32.6 Wh (55 % de 59.2 Wh)
+2026-12-19 16:43:19  ATTENTE commande 2 | non confirmee
+2026-12-19 16:43:21  ATTENTE commande 3 | non confirmee
+2026-12-19 16:43:21  DEBUT   depart universite loyola du congo, kinshasa | scenario 2 | 1 obstacle(s) | altitude 15.0 m | vitesse 4.0 m/s
+2026-12-19 16:44:46  OBSTACLE arret a 2.2 m (avant) | arriere > 8 m
+2026-12-19 16:44:58  CONTOURNEMENT mesures : droite > 8 m | gauche > 8 m | cote choisi droite
+2026-12-19 16:46:08  ECHEC   colis 1 | saint pierre canisius | batterie
+2026-12-20 17:04:52  ATTENTE commande 2 | non confirmee
+2026-12-20 17:04:54  ATTENTE commande 3 | non confirmee
+2026-12-20 17:04:54  DEBUT   depart universite loyola du congo, kinshasa | scenario 2 | 1 obstacle(s) | altitude 10.0 m | vitesse 5.0 m/s
+2026-12-20 17:06:09  OBSTACLE arret a 0.2 m (avant) | arriere > 8 m
+2026-12-20 17:06:21  CONTOURNEMENT mesures : droite 0.2 m | gauche > 8 m | cote choisi gauche
+2026-12-20 17:14:33  ATTENTE commande 2 | non confirmee
+2026-12-20 17:14:39  ATTENTE commande 3 | non confirmee
+2026-12-20 17:14:39  DEBUT   depart université protestante du congo | scenario 2 | 1 obstacle(s) | altitude 7.0 m | vitesse 3.0 m/s
+2026-12-20 17:15:25  OBSTACLE arret a 3.0 m (avant) | arriere > 8 m
+2026-12-20 17:15:37  CONTOURNEMENT mesures : droite > 8 m | gauche > 8 m | cote choisi droite
+2026-12-20 17:17:57  LIVREE  colis 1 | cathédrale du centenaire protestant | batterie 60
+2026-12-20 17:18:48  OBSTACLE arret a 2.6 m (avant) | arriere > 8 m
+2026-12-20 17:19:00  CONTOURNEMENT mesures : droite > 8 m | gauche > 8 m | cote choisi droite
+2026-12-20 17:20:04  FIN     batterie 32 | duree 290 s | distance 430 m | vitesse moyenne 2.5 m/s | energie estimee 26.9 Wh (45 % de 59.2 Wh)
+2026-12-20 21:50:57  ==================== NOUVELLE EXECUTION ====================
+2026-12-20 21:53:58  ATTENTE commande 2 | non confirmee
+2026-12-20 21:53:59  ATTENTE commande 3 | non confirmee
+2026-12-20 21:53:59  DEBUT   depart université loyola du congo | scenario 2 | 1 obstacle(s) | altitude 7.0 m | vitesse 4.0 m/s
+2026-12-20 21:55:24  OBSTACLE arret a 2.3 m (avant) | arriere > 8 m
+2026-12-20 21:55:36  CONTOURNEMENT mesures : droite > 8 m | gauche > 8 m | cote choisi droite
+2026-12-20 21:58:27  ECHEC   colis 1 | saint pierre canisius | batterie
+2026-12-20 22:04:05  FIN     batterie 20 | duree 598 s | distance 388 m | vitesse moyenne 0.8 m/s | energie estimee 55.5 Wh (94 % de 59.2 Wh)
